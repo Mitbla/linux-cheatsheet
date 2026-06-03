@@ -10,5 +10,6 @@
 * 'cp' - copies files or directories from one location to another.
 * 'mv' - moves or renames files and directories.
 * 'cat' - displays the fill contents of a text file in the terminal.
-
+* 'git init' - initializes a brand new, empty local Git repository.
+* '
 
