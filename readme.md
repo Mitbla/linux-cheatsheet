@@ -8,4 +8,5 @@
 * 'touch' - creates a new empty file or updates the timestamp of an existing file.
 * 'rm' - removes/deletes a specified file.
 * 'cp' - copies files or directories from one location to another.
+* 'mv' - moves or renames files and directories.
 
