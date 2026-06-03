@@ -9,4 +9,6 @@
 * 'rm' - removes/deletes a specified file.
 * 'cp' - copies files or directories from one location to another.
 * 'mv' - moves or renames files and directories.
+* 'cat' - displays the fill contents of a text file in the terminal.
+
 
