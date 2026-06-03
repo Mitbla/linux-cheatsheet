@@ -1,4 +1,5 @@
 # Linux and Git Cheat Sheet
 
 ## Linux Commands
-* 'ls' - Lists all files and folders in the current directory.
+* 'ls' - Lists all files and folders in the current directory
+* 'cd' - changes the current working directory to a specified path..
