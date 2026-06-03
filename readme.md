@@ -5,4 +5,5 @@
 * 'cd' - changes the current working directory to a specified path.
 * 'pwd' - prints the absolute path of the ccurrent working directory.
 * 'mkdir' - creates a new empty directory/folder.
+* 'touch' - creates a new empty file or updates the timestamp of an existing file.
 
