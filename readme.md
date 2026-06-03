@@ -11,5 +11,6 @@
 * 'mv' - moves or renames files and directories.
 * 'cat' - displays the fill contents of a text file in the terminal.
 * 'git init' - initializes a brand new, empty local Git repository.
+* 'git status' - shows the current state of the working directory and staging area.
 * '
 
