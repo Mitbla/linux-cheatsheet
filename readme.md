@@ -14,5 +14,6 @@
 * 'git status' - shows the current state of the working directory and staging area.
 * 'git add' - stages changes/files to be included in the next commit snapshot.
 * 'git branch' - lists, creates, or deletes branches in the repository.
-* ' 
+* 'git checkout' - switches between branches or restores working tree files.
+* '  
 
