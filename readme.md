@@ -6,4 +6,5 @@
 * 'pwd' - prints the absolute path of the ccurrent working directory.
 * 'mkdir' - creates a new empty directory/folder.
 * 'touch' - creates a new empty file or updates the timestamp of an existing file.
+* 'rm' - removes/deletes a specified file.
 
